@@ -1,5 +1,5 @@
 {% set name = "html5lib-modern" %}
-{% set version = "1.2" %}
+{% set version = '1.2' %}
 
 package:
   name: {{ name|lower }}
